@@ -1,0 +1,15 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Farm Shop (local)",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "farm_shop",
+      "Username": "farm_user",
+      "Password": "farm_password",
+      "SSLMode": "prefer",
+      "SavePassword": true
+    }
+  }
+}
